@@ -14,6 +14,7 @@
 - Publisher / Author: LexiCraft Press
 - Amazon ASIN: B0HWZPQ8J4
 - Amazon URL: https://www.amazon.com/dp/B0HWZPQ8J4
+- Open Library: https://openlibrary.org/books/OL64148369M/Japanese-English_Dictionary_With_Intelligent_Indexing
 - Detail Page: https://webstatic.github.io/japanese-english-kindle-dictionary.html
 - Lookup Direction: Japanese to English (JA -> EN) native Kindle tap-to-lookup
 - Entries: 190,000+ entries
@@ -24,6 +25,7 @@
 - Publisher / Author: LexiCraft Press
 - Amazon ASIN: B0HVHYQRK7
 - Amazon URL: https://www.amazon.com/dp/B0HVHYQRK7
+- Open Library: https://openlibrary.org/books/OL64126775M/English-Korean_Dictionary_With_Pronunciation_and_Intelligent_Indexing
 - Detail Page: https://webstatic.github.io/english-korean-kindle-dictionary.html
 - Lookup Direction: English to Korean (EN -> KO) native Kindle tap-to-lookup
 - Headwords: 115,830 headwords
@@ -34,6 +36,7 @@
 - Publisher / Author: LexiCraft Press
 - Amazon ASIN: B0HWFWJNHG
 - Amazon URL: https://www.amazon.com/dp/B0HWFWJNHG
+- Open Library: https://openlibrary.org/books/OL64149244M/The_Complete_Kanji_Dictionary_and_Study_Guide
 - Detail Page: https://webstatic.github.io/complete-kanji-kindle-dictionary.html
 - Scope: 5,380 Japanese Kanji (JLPT N5 through N1 and beyond)
 - Key Features: Ordered by Just-in-Time Building Blocks, stroke order diagrams, On'yomi & Kun'yomi readings, radical/component breakdowns, vocabulary compounds, Kindle lookup ready.
@@ -43,6 +46,7 @@
 - Publisher / Author: LexiCraft Press
 - Amazon ASIN: B0HVXR6658
 - Amazon URL: https://www.amazon.com/dp/B0HVXR6658
+- Open Library: https://openlibrary.org/books/OL64148730M/Essential_JLPT_N5_N4_Kanji_Dictionary_and_Study_Guide
 - Detail Page: https://webstatic.github.io/jlpt-n5-n4-kanji-kindle-dictionary.html
 - Scope: JLPT N5 & N4 Japanese Kanji
 - Key Features: Stroke order, On'yomi & Kun'yomi readings, meanings, and top frequent compounds optimized for Kindle lookup.
