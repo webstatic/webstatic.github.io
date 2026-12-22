@@ -1,6 +1,6 @@
 # LexiCraft Press — Native Kindle Lookup Dictionaries
 
-> LexiCraft Press publishes native Amazon Kindle Default Dictionaries engineered for offline tap-to-lookup, full English/target-language inflection indexing, IPA pronunciation, and structured learner-friendly definitions.
+> LexiCraft Press publishes native Amazon Kindle Default Dictionaries engineered for offline tap-to-lookup, full inflection and verb conjugation indexing, pronunciation guides (IPA, Romaji, Pitch Accent), and structured learner-friendly definitions.
 
 ## Official Links
 - Website: https://webstatic.github.io/
@@ -9,7 +9,18 @@
 
 ## Published Kindle Lookup Dictionaries
 
-### 1. English-Korean Dictionary With Pronunciation and Intelligent Indexing
+### 1. Japanese-English Dictionary With Intelligent Indexing
+- Full Title: Japanese-English Dictionary With Intelligent Indexing: Japanese to English Tap Lookup: 190,000+ Entries with Verb Conjugations, Romaji, Pitch Accent, Examples & Kanji
+- Publisher / Author: LexiCraft Press
+- Amazon ASIN: B0HWZPQ8J4
+- Amazon URL: https://www.amazon.com/dp/B0HWZPQ8J4
+- Detail Page: https://webstatic.github.io/japanese-english-kindle-dictionary.html
+- Lookup Direction: Japanese to English (JA -> EN) native Kindle tap-to-lookup
+- Entries: 190,000+ entries
+- Key Features: Full Japanese verb & adjective conjugations, Romaji, Pitch Accent, example sentences, Kanji breakdowns, 100% offline default Kindle dictionary.
+
+### 2. English-Korean Dictionary With Pronunciation and Intelligent Indexing
+- Full Title: English-Korean Dictionary With Pronunciation and Intelligent Indexing: 115,830 Headwords, English to Korean Tap Lookup, Full Inflections, IPA, Sense-Grouped Meanings & Synonyms
 - Publisher / Author: LexiCraft Press
 - Amazon ASIN: B0HVHYQRK7
 - Amazon URL: https://www.amazon.com/dp/B0HVHYQRK7
@@ -18,9 +29,20 @@
 - Headwords: 115,830 headwords
 - Key Features: Full English inflections (plurals, verb tenses, comparatives, participles), IPA pronunciation, sense-grouped meanings, synonyms, 100% offline default Kindle dictionary.
 
-### 2. Essential JLPT N5 & N4 Kanji Dictionary and Study Guide
+### 3. The Complete Kanji Dictionary and Study Guide
+- Full Title: The Complete Kanji Dictionary and Study Guide: 5,380 Japanese Kanji Ordered by Just-in-Time Building Blocks: JLPT N5–N1, Stroke Order Diagrams, Readings, Components & Compounds (Kindle Lookup Ready)
+- Publisher / Author: LexiCraft Press
+- Amazon ASIN: B0HWFWJNHG
+- Amazon URL: https://www.amazon.com/dp/B0HWFWJNHG
+- Detail Page: https://webstatic.github.io/complete-kanji-kindle-dictionary.html
+- Scope: 5,380 Japanese Kanji (JLPT N5 through N1 and beyond)
+- Key Features: Ordered by Just-in-Time Building Blocks, stroke order diagrams, On'yomi & Kun'yomi readings, radical/component breakdowns, vocabulary compounds, Kindle lookup ready.
+
+### 4. Essential JLPT N5 & N4 Kanji Dictionary and Study Guide
+- Full Title: Essential JLPT N5 & N4 Kanji Dictionary and Study Guide: Stroke Order, Readings, Meanings, and Top Frequent Compounds for Kindle Lookup
 - Publisher / Author: LexiCraft Press
 - Amazon ASIN: B0HVXR6658
 - Amazon URL: https://www.amazon.com/dp/B0HVXR6658
 - Detail Page: https://webstatic.github.io/jlpt-n5-n4-kanji-kindle-dictionary.html
+- Scope: JLPT N5 & N4 Japanese Kanji
 - Key Features: Stroke order, On'yomi & Kun'yomi readings, meanings, and top frequent compounds optimized for Kindle lookup.
