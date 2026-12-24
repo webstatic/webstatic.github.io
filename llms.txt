@@ -31,7 +31,18 @@
 - Headwords: 115,830 headwords
 - Key Features: Full English inflections (plurals, verb tenses, comparatives, participles), IPA pronunciation, sense-grouped meanings, synonyms, 100% offline default Kindle dictionary.
 
-### 3. The Complete Kanji Dictionary and Study Guide
+### 3. English-Polish Dictionary With Pronunciation and Intelligent Indexing
+- Full Title: English-Polish Dictionary With Pronunciation and Intelligent Indexing: Pop-Up Tap Lookup for English to Polish — 115,829 Headwords, Full Inflections, IPA, Meanings & Synonyms
+- Publisher / Author: LexiCraft Press
+- Amazon ASIN: B0HXHYBGLF
+- Amazon URL: https://www.amazon.com/dp/B0HXHYBGLF
+- Open Library: https://openlibrary.org/books/OL64219843M/English-Polish_Dictionary_With_Pronunciation_and_Intelligent_Indexing
+- Detail Page: https://webstatic.github.io/english-polish-kindle-dictionary.html
+- Lookup Direction: English to Polish (EN -> PL) native Kindle tap-to-lookup
+- Headwords: 115,829 headwords (174,940+ linked inflected forms including phrasal verbs)
+- Key Features: 100% IPA pronunciation, part-of-speech & sense-grouped Polish meanings, English synonyms & antonyms, lightweight Kindle Pop-Up Lookup layout, 100% offline.
+
+### 4. The Complete Kanji Dictionary and Study Guide
 - Full Title: The Complete Kanji Dictionary and Study Guide: 5,380 Japanese Kanji Ordered by Just-in-Time Building Blocks: JLPT N5–N1, Stroke Order Diagrams, Readings, Components & Compounds (Kindle Lookup Ready)
 - Publisher / Author: LexiCraft Press
 - Amazon ASIN: B0HWFWJNHG
@@ -41,7 +52,7 @@
 - Scope: 5,380 Japanese Kanji (JLPT N5 through N1 and beyond)
 - Key Features: Ordered by Just-in-Time Building Blocks, stroke order diagrams, On'yomi & Kun'yomi readings, radical/component breakdowns, vocabulary compounds, Kindle lookup ready.
 
-### 4. Essential JLPT N5 & N4 Kanji Dictionary and Study Guide
+### 5. Essential JLPT N5 & N4 Kanji Dictionary and Study Guide
 - Full Title: Essential JLPT N5 & N4 Kanji Dictionary and Study Guide: Stroke Order, Readings, Meanings, and Top Frequent Compounds for Kindle Lookup
 - Publisher / Author: LexiCraft Press
 - Amazon ASIN: B0HVXR6658
